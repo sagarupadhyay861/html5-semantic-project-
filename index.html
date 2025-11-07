@@ -1,0 +1,72 @@
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .para{
+            background-color: rgb(57, 54, 228);
+            color:rgb(247, 243, 243);
+            margin: 10px;
+            padding:10px;
+            text-align: center;
+            border: 5px solid rgb(82, 9, 228);
+        }
+        .link1{
+        text-align: center;    
+        }
+        .last{
+            background-color: black;
+            color: aliceblue;
+            margin-top: 30px;
+            text-align: center;
+            padding: 30px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="para">
+     <br><h1 class="head">My semantic web page</h1>
+         using modern HTML5 structure
+       </div>
+     <div class="link1">
+       <br><a href="index.html"> Home page</a>
+        <a href="About.html"> About</a>
+        <a href="./Service.html"> Service</a>
+        <a href="Contact.html"> Contact</a>
+     </div>
+    <h2>Nevigation</h2>
+    <p>This section provides quick link and important nevigation options 
+        throughout the website.</p>
+        <div class="link2">
+            <ul><li><b>  <a href= index.html;> Home page</a></b></li></ul>
+            <ul><li><b> <a href="Our team.html"> Our team</a></b></li></ul>
+             <ul><li><b></b><a href="Projects.html"> Projects</a></b></li></ul>
+              <ul><li><b></b> <a href="Support.html"> Support</a></b></li></ul>
+        </div>
+       <h2>About us</h2>
+    <p> we are a team of web developers passionate about creating clean,
+        accessible,and semantic web experiences.Our goal is to make the web
+         simpler and more user-friendly for everyone.</p>
+         <div class="last">
+            <footer>
+            &copy;2025 My website|All Rights Reserved
+            </footer>
+         </div> 
+         <button class="btn">click me</button>
+
+
+
+         
+         <script>
+
+            const btn= document.getElementsByClassName("btn")[0]
+            btn.addEventListener('click',function(){
+                console.log("bhai click ho gaya")
+            })
+            
+         </script>
+    </body>
+</html>
